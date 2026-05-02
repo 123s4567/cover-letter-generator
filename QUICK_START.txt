@@ -1,0 +1,171 @@
+════════════════════════════════════════════════════════════════
+    COVER LETTER GENERATOR - QUICK START GUIDE
+════════════════════════════════════════════════════════════════
+
+📦 WHAT YOU HAVE:
+─────────────────
+1. cover_letter_generator.py          → Main application
+2. build_windows.bat                  → Build script (Windows only)
+3. Assistant_Professor_Cover_...docx  → Template document
+4. README_SETUP_GUIDE.txt            → Detailed instructions
+5. cover_letter_generator.spec       → PyInstaller config
+
+════════════════════════════════════════════════════════════════
+OPTION 1: BUILD EXECUTABLE YOURSELF (Recommended)
+════════════════════════════════════════════════════════════════
+
+⚠️  REQUIREMENTS:
+─────────────────
+✓ Windows 7/8/10/11
+✓ Python 3.8+ installed (https://www.python.org/downloads/)
+✓ Python added to PATH (checkbox during Python installation)
+
+📋 STEPS:
+─────────
+1. Download all 5 files to a folder (e.g., C:\CoverLetterApp\)
+
+2. Right-click on build_windows.bat → "Run as administrator"
+
+3. Wait for completion (2-5 minutes)
+   - You'll see installation messages
+   - Build progress will be shown
+   - Success message at the end
+
+4. Look in the "dist" folder for:
+   CoverLetterGenerator.exe ✓
+
+5. Copy CoverLetterGenerator.exe anywhere you want:
+   - Desktop
+   - Documents
+   - Program Files
+   - USB drive
+   - Share with others
+
+════════════════════════════════════════════════════════════════
+OPTION 2: MANUAL BUILD (If batch script fails)
+════════════════════════════════════════════════════════════════
+
+Open Command Prompt (Win+R → cmd) and run:
+
+  pip install python-docx pyinstaller
+
+  pyinstaller --onefile --windowed --name "CoverLetterGenerator" cover_letter_generator.py
+
+Output: CoverLetterGenerator.exe in "dist" folder
+
+════════════════════════════════════════════════════════════════
+USING THE APPLICATION
+════════════════════════════════════════════════════════════════
+
+1. Double-click CoverLetterGenerator.exe
+   → Application window opens
+
+2. Click "Select Template"
+   → Choose Assistant_Professor_Cover_Letter_Template.docx
+
+3. (Optional) Click "Output Folder"
+   → Choose where to save generated letters
+
+4. Fill in the form fields:
+   ✓ Date (auto-filled)
+   ✓ College/University Name
+   ✓ Department Name
+   ✓ College Address
+   ✓ City, State
+   ✓ Institutional Values/Focus
+   ✓ LinkedIn URL
+   ✓ GitHub URL
+
+5. Click "Generate Cover Letter"
+   → File is created instantly
+   → Success message shows file location
+
+6. Generated file example:
+   CoverLetter_Delhi_Institute_20260515_143022.docx
+
+7. Repeat steps 4-5 for other colleges
+   → Click "Reset" to clear fields
+
+════════════════════════════════════════════════════════════════
+TROUBLESHOOTING
+════════════════════════════════════════════════════════════════
+
+❌ "Python is not installed"
+→ Install Python 3.8+ from https://www.python.org/
+→ CHECK: "Add Python to PATH" during installation
+
+❌ "Command not found: pyinstaller"
+→ Run: pip install pyinstaller
+→ Then run the build script again
+
+❌ Application won't start
+→ Right-click CoverLetterGenerator.exe
+→ Run as Administrator
+
+❌ "Template file not found"
+→ Keep template file in same folder as executable
+→ Or select it using "Select Template" button
+
+❌ Placeholders not replaced
+→ Check template for correct placeholder names
+→ Example: [COLLEGE/UNIVERSITY NAME] (case-sensitive)
+
+════════════════════════════════════════════════════════════════
+FILE LOCATIONS (After Building)
+════════════════════════════════════════════════════════════════
+
+Created folders:
+  build\          → Build files (can delete after use)
+  dist\           → YOUR EXECUTABLE IS HERE ✓
+                    dist\CoverLetterGenerator.exe
+
+You can delete:
+  - build folder
+  - CoverLetterGenerator.spec
+  - .py source files (unless you want to modify)
+
+Keep:
+  - CoverLetterGenerator.exe
+  - Assistant_Professor_Cover_Letter_Template.docx
+
+════════════════════════════════════════════════════════════════
+CUSTOMIZATION & MODIFICATIONS
+════════════════════════════════════════════════════════════════
+
+Want to modify the app? Edit cover_letter_generator.py:
+
+Around line 95, find:
+  field_info = [
+    ("date", "Date (e.g., May 15, 2026)"),
+    ...
+  ]
+
+Add/remove fields here, then rebuild using build_windows.bat
+
+════════════════════════════════════════════════════════════════
+SHARING THE EXECUTABLE
+════════════════════════════════════════════════════════════════
+
+✓ CoverLetterGenerator.exe is completely portable
+✓ No installation needed on recipient's computer
+✓ Works on Windows 7/8/10/11 (64-bit)
+✓ Can be shared via email, USB, cloud drive, etc.
+✓ Recipient just needs template file to generate letters
+
+════════════════════════════════════════════════════════════════
+NEXT STEPS
+════════════════════════════════════════════════════════════════
+
+1. Build the executable (Option 1)
+2. Test with one college application
+3. Review generated document
+4. Use for other college applications
+5. Customize template as needed
+
+════════════════════════════════════════════════════════════════
+
+For detailed documentation, see: README_SETUP_GUIDE.txt
+
+Good luck with your job applications! 🎓
+
+════════════════════════════════════════════════════════════════

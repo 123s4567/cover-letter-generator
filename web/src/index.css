@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-body-mono: "Space Grotesk", sans-serif;
+  --font-h1: "Space Grotesk", sans-serif;
+  --font-h2: "Space Grotesk", sans-serif;
+  --font-code: "Space Grotesk", sans-serif;
+  --font-label-caps: "Space Grotesk", sans-serif;
+
+  --color-surface-container-lowest: #0e0e0e;
+  --color-surface-container-low: #1c1b1b;
+  --color-surface-container: #20201f;
+  --color-surface: #131313;
+  --color-surface-variant: #353535;
+  --color-on-surface: #e5e2e1;
+  --color-on-surface-variant: #c4c7c8;
+  --color-primary: #ffffff;
+  --color-secondary: #c6c6c6;
+}
+
+/* Technical Brutalism Overrides */
+body { 
+  background-color: #000; 
+  color: #fff; 
+  font-family: var(--font-body-mono);
+  margin: 0;
+}
+* { border-radius: 0 !important; }
+
+/* Custom scrollbar for console */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #0e0e0e; border-left: 1px solid #353535; }
+::-webkit-scrollbar-thumb { background: #e5e2e1; border: 1px solid #000; }
+::-webkit-scrollbar-corner { background: #0e0e0e; }
+
+/* Crosshair Markers */
+.crosshair { position: relative; }
+.crosshair::before, .crosshair::after { content: ''; position: absolute; background-color: #e5e2e1; }
+.crosshair-tl::before { top: -4px; left: -1px; width: 1px; height: 9px; }
+.crosshair-tl::after { top: -1px; left: -4px; width: 9px; height: 1px; }
+.crosshair-tr::before { top: -4px; right: -1px; width: 1px; height: 9px; }
+.crosshair-tr::after { top: -1px; right: -4px; width: 9px; height: 1px; }
+.crosshair-bl::before { bottom: -4px; left: -1px; width: 1px; height: 9px; }
+.crosshair-bl::after { bottom: -1px; left: -4px; width: 9px; height: 1px; }
+.crosshair-br::before { bottom: -4px; right: -1px; width: 1px; height: 9px; }
+.crosshair-br::after { bottom: -1px; right: -4px; width: 9px; height: 1px; }
+
+/* Form inputs styling for terminal look */
+.terminal-input:focus {
+    outline: none;
+    border-color: #ffffff;
+    box-shadow: none;
+}
+.terminal-input:focus + .cursor {
+    display: inline-block;
+    animation: blink 1s step-end infinite;
+}
+
+/* Typewriter effect simulation for console */
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+.cursor-blink { 
+  display: inline-block; 
+  width: 8px; 
+  height: 1em; 
+  background-color: #e5e2e1; 
+  vertical-align: middle; 
+  animation: blink 1s step-end infinite; 
+}

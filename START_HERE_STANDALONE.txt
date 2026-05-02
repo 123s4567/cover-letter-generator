@@ -1,0 +1,130 @@
+════════════════════════════════════════════════════════════════
+   COVER LETTER GENERATOR - STANDALONE VERSION
+   2 WAYS TO USE IT (PICK ONE!)
+════════════════════════════════════════════════════════════════
+
+✨ NEW: ZERO external dependencies!
+   Uses only Python built-in libraries
+
+════════════════════════════════════════════════════════════════
+🚀 OPTION 1: RUN IMMEDIATELY (30 seconds)
+════════════════════════════════════════════════════════════════
+
+Fastest way to start using:
+
+1. Put these 3 files in one folder:
+   ✓ cover_letter_generator_standalone.py
+   ✓ run_direct.bat
+   ✓ Assistant_Professor_Cover_Letter_Template.docx
+
+2. Double-click: run_direct.bat
+
+3. App starts! ✓
+   └─ Click "Select Template"
+   └─ Choose the .docx file
+   └─ Fill form → Generate
+
+Done! No compilation, no waiting!
+
+════════════════════════════════════════════════════════════════
+📦 OPTION 2: BUILD EXECUTABLE (3 minutes)
+════════════════════════════════════════════════════════════════
+
+Creates portable .exe file (ideal for sharing):
+
+1. Put these 3 files in one folder:
+   ✓ cover_letter_generator_standalone.py
+   ✓ build_standalone.bat
+   ✓ Assistant_Professor_Cover_Letter_Template.docx
+
+2. Double-click: build_standalone.bat
+
+3. Wait for "SUCCESS" message (~2-3 minutes)
+
+4. Find CoverLetterGenerator.exe in "dist" folder
+
+5. Copy .exe to Desktop or share with others
+
+Done! Standalone executable, no Python needed!
+
+════════════════════════════════════════════════════════════════
+🎯 WHICH OPTION SHOULD YOU CHOOSE?
+════════════════════════════════════════════════════════════════
+
+Choose OPTION 1 if:
+  • You want to use it right now
+  • You're just testing it out
+  • You have Python on this computer
+  • You don't need to share the app
+
+Choose OPTION 2 if:
+  • You want a portable .exe file
+  • You want to put it on Desktop
+  • You want to share with others
+  • You don't want Python as dependency
+
+════════════════════════════════════════════════════════════════
+⚡ RIGHT NOW (Next 2 minutes)
+════════════════════════════════════════════════════════════════
+
+1. Create new folder: CoverLetterApp
+2. Copy files into folder:
+   - cover_letter_generator_standalone.py
+   - run_direct.bat
+   - Assistant_Professor_Cover_Letter_Template.docx
+3. Double-click: run_direct.bat
+4. SELECT TEMPLATE: Choose the .docx file
+5. FILL FORM: University name, department, etc
+6. GENERATE: Click "Generate Cover Letter"
+
+That's it! Your first cover letter is ready! 🎓
+
+════════════════════════════════════════════════════════════════
+📋 WHAT YOU NEED TO KNOW
+════════════════════════════════════════════════════════════════
+
+✓ No pip installation needed
+✓ No external libraries needed
+✓ Just Python + built-in modules
+✓ Works because Python is already in your PATH
+✓ Takes 30 seconds to run (Option 1)
+✓ Or 3 minutes to build .exe (Option 2)
+
+════════════════════════════════════════════════════════════════
+🎁 NEW FILES YOU HAVE
+════════════════════════════════════════════════════════════════
+
+1. cover_letter_generator_standalone.py
+   └─ Main app (uses ONLY built-in Python libraries!)
+
+2. run_direct.bat
+   └─ Shortcut to run the app immediately
+
+3. build_standalone.bat
+   └─ Shortcut to build a .exe executable
+
+4. STANDALONE_VERSION_GUIDE.txt
+   └─ Detailed guide (this file)
+
+════════════════════════════════════════════════════════════════
+✨ HIGHLIGHTS
+════════════════════════════════════════════════════════════════
+
+• Zero external dependencies
+• No pip needed
+• Direct .docx file manipulation
+• Same great features as before
+• 8 customizable form fields
+• Batch generation support
+• Progress indicator
+• Success notifications
+
+════════════════════════════════════════════════════════════════
+
+READY? Let's go! 🚀
+
+→ Choose Option 1 or 2 above
+→ Follow the 3-5 simple steps
+→ Generate your cover letters!
+
+════════════════════════════════════════════════════════════════

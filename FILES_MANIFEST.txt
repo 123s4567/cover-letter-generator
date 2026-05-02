@@ -1,0 +1,331 @@
+════════════════════════════════════════════════════════════════
+   COVER LETTER GENERATOR - FILES MANIFEST & SUMMARY
+════════════════════════════════════════════════════════════════
+
+Created Date: May 2, 2026
+Application Version: 1.0
+Status: Ready to Use
+
+════════════════════════════════════════════════════════════════
+📁 FILES INCLUDED
+════════════════════════════════════════════════════════════════
+
+1. ASSISTANT_PROFESSOR_COVER_LETTER_TEMPLATE.DOCX
+   ├─ Type: Word Document Template
+   ├─ Purpose: Template with all placeholders for customization
+   ├─ Size: ~11 KB
+   ├─ Usage: Open in Word and use "Select Template" in application
+   └─ Note: Can be modified to add/remove fields as needed
+
+2. COVER_LETTER_GENERATOR.PY
+   ├─ Type: Python Source Code
+   ├─ Purpose: Main application logic
+   ├─ Size: ~11 KB
+   ├─ Usage: Run build script to create executable from this
+   └─ Note: For advanced users to modify functionality
+
+3. BUILD_WINDOWS.BAT
+   ├─ Type: Batch Script (Windows)
+   ├─ Purpose: Automated build script
+   ├─ Size: ~1.7 KB
+   ├─ Usage: Double-click to create CoverLetterGenerator.exe
+   └─ Requirement: Windows with Python 3.8+ installed
+
+4. BUILD_WINDOWS.PS1
+   ├─ Type: PowerShell Script (Windows)
+   ├─ Purpose: Alternative build script with better UI
+   ├─ Size: ~2 KB
+   ├─ Usage: Right-click → "Run with PowerShell"
+   └─ Requirement: Windows with Python 3.8+ installed
+
+5. COVER_LETTER_GENERATOR.SPEC
+   ├─ Type: PyInstaller Configuration
+   ├─ Purpose: Configuration for building executable
+   ├─ Size: ~791 bytes
+   ├─ Usage: Auto-used by build scripts
+   └─ Note: Advanced - usually don't need to modify
+
+6. QUICK_START.TXT
+   ├─ Type: Quick Reference Guide
+   ├─ Purpose: Fast setup instructions
+   ├─ Size: ~4 KB
+   ├─ Usage: Read before building
+   └─ Covers: Build steps, usage, troubleshooting
+
+7. README_SETUP_GUIDE.TXT
+   ├─ Type: Comprehensive Documentation
+   ├─ Purpose: Detailed instructions and reference
+   ├─ Size: ~8 KB
+   ├─ Usage: Complete guide for all scenarios
+   └─ Covers: Installation, usage, troubleshooting, advanced topics
+
+8. FILES_MANIFEST.TXT (This File)
+   ├─ Type: Reference Document
+   ├─ Purpose: Overview of all files
+   ├─ Size: ~3 KB
+   └─ Usage: Quick reference for what each file does
+
+════════════════════════════════════════════════════════════════
+🚀 QUICK START (3 STEPS)
+════════════════════════════════════════════════════════════════
+
+Step 1: INSTALL PYTHON (If not already installed)
+   └─ Download from: https://www.python.org/downloads/
+   └─ Version needed: 3.8 or higher
+   └─ CHECK: "Add Python to PATH" during installation
+
+Step 2: BUILD THE EXECUTABLE
+   └─ Double-click: build_windows.bat
+      OR
+   └─ Right-click: build_windows.ps1 → "Run with PowerShell"
+   └─ Wait for completion (2-5 minutes)
+
+Step 3: RUN THE APPLICATION
+   └─ Go to: dist/CoverLetterGenerator.exe
+   └─ Double-click to run
+   └─ Start generating cover letters!
+
+════════════════════════════════════════════════════════════════
+📋 FILE ORGANIZATION SUGGESTIONS
+════════════════════════════════════════════════════════════════
+
+OPTION A: Development Folder
+────────────────────────────
+CoverLetterApp/
+├── cover_letter_generator.py
+├── build_windows.bat
+├── build_windows.ps1
+├── cover_letter_generator.spec
+├── Assistant_Professor_Cover_Letter_Template.docx
+├── QUICK_START.txt
+├── README_SETUP_GUIDE.txt
+└── FILES_MANIFEST.txt
+    │
+    └── dist/
+        └── CoverLetterGenerator.exe (created after build)
+
+OPTION B: After Building (Minimal Setup)
+──────────────────────────────────────────
+Applications/
+├── CoverLetterGenerator.exe
+└── Assistant_Professor_Cover_Letter_Template.docx
+
+(Keep on Desktop or Documents folder for easy access)
+
+════════════════════════════════════════════════════════════════
+🔧 FEATURES OF THE APPLICATION
+════════════════════════════════════════════════════════════════
+
+✓ User-Friendly GUI
+  └─ No technical knowledge required
+  └─ Simple, intuitive interface
+
+✓ Flexible File Selection
+  └─ Choose any template file
+  └─ Choose output directory
+  └─ Browse buttons for easy navigation
+
+✓ Pre-Populated Fields
+  └─ Date auto-filled with current date
+  └─ Other fields ready for customization
+
+✓ Multi-line Text Support
+  └─ Institutional values field accepts multiple lines
+  └─ Perfect for longer text entries
+
+✓ Batch Generation
+  └─ Generate multiple letters in succession
+  └─ Reset button to clear fields quickly
+
+✓ Progress Indication
+  └─ Visual feedback during generation
+  └─ Status messages for user awareness
+
+✓ Success Notifications
+  └─ Alerts when generation completes
+  └─ Option to open file automatically
+
+✓ Error Handling
+  └─ Validation of required fields
+  └─ Helpful error messages
+  └─ Prevents common mistakes
+
+✓ Portable
+  └─ Standalone executable
+  └─ No installation required
+  └─ Works on Windows 7/8/10/11 (64-bit)
+
+════════════════════════════════════════════════════════════════
+📝 FORM FIELDS IN APPLICATION
+════════════════════════════════════════════════════════════════
+
+1. Date
+   Default: Current date (auto-filled)
+   Example: May 15, 2026
+   Template Placeholder: [DATE]
+
+2. College/University Name
+   Example: Delhi Institute of Technology
+   Template Placeholder: [COLLEGE/UNIVERSITY NAME]
+
+3. Department Name
+   Example: Department of Computer Science
+   Template Placeholder: [DEPARTMENT NAME]
+
+4. College Address
+   Example: Plot No. 123, Sector 45
+   Template Placeholder: [COLLEGE ADDRESS]
+
+5. City, State
+   Example: Delhi, Delhi
+   Template Placeholder: [CITY, STATE]
+
+6. Institutional Values/Focus
+   Example: Innovation-driven research and student-centric education
+   Template Placeholder: [INSERT INSTITUTIONAL VALUES/FOCUS]
+   Note: Multi-line text field
+
+7. LinkedIn URL
+   Example: https://linkedin.com/in/yourprofile
+   Template Placeholder: [YOUR_LINKEDIN_URL]
+
+8. GitHub URL
+   Example: https://github.com/yourprofile
+   Template Placeholder: [YOUR_GITHUB_URL]
+
+════════════════════════════════════════════════════════════════
+🔑 KEY PLACEHOLDERS IN TEMPLATE
+════════════════════════════════════════════════════════════════
+
+The template contains these placeholders (case-sensitive):
+  • [DATE]
+  • [COLLEGE/UNIVERSITY NAME]
+  • [DEPARTMENT NAME]
+  • [COLLEGE ADDRESS]
+  • [CITY, STATE]
+  • [INSERT INSTITUTIONAL VALUES/FOCUS]
+  • [SIGNATURE LINE]
+  • [YOUR_LINKEDIN_URL]
+  • [YOUR_GITHUB_URL]
+
+Application replaces all of these automatically.
+
+════════════════════════════════════════════════════════════════
+💾 OUTPUT FILES
+════════════════════════════════════════════════════════════════
+
+File Naming Convention:
+  CoverLetter_[CollegeName]_[Timestamp].docx
+
+Example:
+  CoverLetter_Delhi_Institute_20260515_143022.docx
+
+Location:
+  Default: Your Documents folder (customizable in app)
+
+Format:
+  .docx (Microsoft Word format)
+  Can be opened in: Word, LibreOffice, Google Docs
+
+════════════════════════════════════════════════════════════════
+⚙️ SYSTEM REQUIREMENTS
+════════════════════════════════════════════════════════════════
+
+To Build:
+  ✓ Windows 7, 8, 10, or 11 (64-bit recommended)
+  ✓ Python 3.8 or higher
+  ✓ 200 MB disk space (temporary, for build)
+  ✓ Administrator access to install Python
+
+To Run (After Building):
+  ✓ Windows 7, 8, 10, or 11 (64-bit recommended)
+  ✓ NO Python installation required
+  ✓ ~50 MB disk space for executable
+  ✓ Microsoft Word or compatible software (to edit generated files)
+
+════════════════════════════════════════════════════════════════
+📞 TROUBLESHOOTING QUICK REFERENCE
+════════════════════════════════════════════════════════════════
+
+Issue                          Solution
+──────────────────────────────────────────────────────────────
+Python not found              Install Python from python.org
+                             Check "Add Python to PATH"
+
+PyInstaller command failed    Run: pip install pyinstaller
+
+Build script won't start      Run as Administrator
+
+Template not selected          Click "Select Template" button
+                             Choose .docx file
+
+Fields not replaced           Check placeholder spelling
+                             Verify template is valid
+
+Application won't open        Run as Administrator
+                             Check system requirements
+
+File not generated            Check output folder path
+                             Ensure write permissions
+
+════════════════════════════════════════════════════════════════
+🎓 USE CASES
+════════════════════════════════════════════════════════════════
+
+✓ Apply for multiple Assistant Professor positions
+✓ Quickly customize cover letter for different colleges
+✓ Maintain consistency across applications
+✓ Save time on repetitive tasks
+✓ Generate batches of letters efficiently
+✓ Share template with colleagues
+
+════════════════════════════════════════════════════════════════
+📚 ADDITIONAL RESOURCES
+════════════════════════════════════════════════════════════════
+
+Python Installation:
+  https://www.python.org/downloads/
+
+Microsoft Word:
+  https://www.office.com/
+
+LibreOffice (Free Alternative):
+  https://www.libreoffice.org/
+
+PyInstaller Documentation:
+  https://pyinstaller.org/
+
+════════════════════════════════════════════════════════════════
+🔄 VERSION INFORMATION
+════════════════════════════════════════════════════════════════
+
+Application: Cover Letter Generator v1.0
+Created: May 2, 2026
+Author: Saransh Kushwaha
+Status: Stable & Ready for Use
+
+Build Tools:
+  • Python 3.12
+  • PyInstaller 6.20.0
+  • python-docx 1.2.0
+  • Tkinter (built-in)
+
+════════════════════════════════════════════════════════════════
+📄 NEXT STEPS
+════════════════════════════════════════════════════════════════
+
+1. Read QUICK_START.txt for fast setup
+2. Run build_windows.bat (or .ps1)
+3. Test with one college application
+4. Review generated document
+5. Use for remaining applications
+6. Customize template if needed
+
+════════════════════════════════════════════════════════════════
+
+Ready to generate cover letters? Let's go! 🚀
+
+For detailed instructions, see: README_SETUP_GUIDE.txt
+For quick reference, see: QUICK_START.txt
+
+════════════════════════════════════════════════════════════════

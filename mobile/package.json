@@ -1,0 +1,40 @@
+{
+  "name": "mobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "buffer": "^6.0.3",
+    "docxtemplater": "^3.68.6",
+    "events": "^3.3.0",
+    "expo": "~54.0.33",
+    "expo-document-picker": "^55.0.13",
+    "expo-file-system": "^55.0.17",
+    "expo-font": "^55.0.6",
+    "expo-sharing": "^55.0.18",
+    "expo-status-bar": "~3.0.9",
+    "jszip": "^3.10.1",
+    "lucide-react-native": "^1.14.0",
+    "papaparse": "^5.5.3",
+    "path-browserify": "^1.0.1",
+    "pizzip": "^3.2.0",
+    "process": "^0.11.10",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-reanimated": "^4.3.0",
+    "react-native-svg": "^15.15.4",
+    "stream-browserify": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "~19.1.0",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
